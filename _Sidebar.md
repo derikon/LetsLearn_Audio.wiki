@@ -15,6 +15,7 @@
 + [DSPFilters](https://github.com/derikon/LetsLearn_Audio/wiki/DSPFilters)
 + [KFR](https://github.com/derikon/LetsLearn_Audio/wiki/KFR)
 + [Maximilian](https://github.com/derikon/LetsLearn_Audio/wiki/Maximilian)
++ [Faust](https://github.com/derikon/LetsLearn_Audio/wiki/Faust)
 
 
 ### Synthesizers
@@ -24,6 +25,7 @@
 + [Tonic](https://github.com/derikon/LetsLearn_Audio/wiki/Tonic)
 + [KFR](https://github.com/derikon/LetsLearn_Audio/wiki/KFR)
 + [Maximilian](https://github.com/derikon/LetsLearn_Audio/wiki/Maximilian)
++ [Faust](https://github.com/derikon/LetsLearn_Audio/wiki/Faust)
 
 
 ## Hardware
