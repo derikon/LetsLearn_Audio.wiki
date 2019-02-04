@@ -10,15 +10,20 @@
 
 [Home](https://github.com/derikon/LetsLearn_Audio/wiki/Software)
 
-### DSP
+
+### Programming Languages
+
++ [Faust](https://github.com/derikon/LetsLearn_Audio/wiki/Faust)
+
+### Libraries & Frameworks
 
 + [ofxPDSP](https://github.com/derikon/LetsLearn_Audio/wiki/ofxPDSP)
 + [eDSP](https://github.com/derikon/LetsLearn_Audio/wiki/eDSP)
 + [DSPFilters](https://github.com/derikon/LetsLearn_Audio/wiki/DSPFilters)
 + [KFR](https://github.com/derikon/LetsLearn_Audio/wiki/KFR)
 + [Maximilian](https://github.com/derikon/LetsLearn_Audio/wiki/Maximilian)
-+ [Faust](https://github.com/derikon/LetsLearn_Audio/wiki/Faust)
 + [SuperCollider](https://github.com/derikon/LetsLearn_Audio/wiki/SuperCollider)
++ [JUCE](https://github.com/derikon/LetsLearn_Audio/wiki/JUCE)
 
 
 ### Synthesizers
@@ -26,11 +31,6 @@
 + [VCV Rack](https://github.com/derikon/LetsLearn_Audio/wiki/VCVRack)
 + [VOSIMSynth](https://github.com/derikon/LetsLearn_Audio/wiki/VOSIMSynth)
 + [Tonic](https://github.com/derikon/LetsLearn_Audio/wiki/Tonic)
-+ [KFR](https://github.com/derikon/LetsLearn_Audio/wiki/KFR)
-+ [Maximilian](https://github.com/derikon/LetsLearn_Audio/wiki/Maximilian)
-+ [Faust](https://github.com/derikon/LetsLearn_Audio/wiki/Faust)
-+ [SuperCollider](https://github.com/derikon/LetsLearn_Audio/wiki/SuperCollider)
-+ [JUCE](https://github.com/derikon/LetsLearn_Audio/wiki/JUCE)
 + [Simpe JUCE & Maximilian VSTs](https://github.com/derikon/LetsLearn_Audio/wiki/Simple-JUCE-and-Maximilian-VSTs)
 
 
@@ -51,3 +51,8 @@
 ### Synthesizers
 
 + [NSynth](https://github.com/derikon/LetsLearn_Audio/wiki/NSynth)
+
+
+### Misc
+
++ [OMSynth](https://github.com/derikon/LetsLearn_Audio/wiki/OMSynth)
