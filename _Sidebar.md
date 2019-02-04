@@ -5,9 +5,6 @@
 ## Theory
 
 
-***
-
-
 ## Software
 
 
@@ -17,9 +14,6 @@
 
 
 ### Synthesizers
-
-
-***
 
 
 ## Hardware
