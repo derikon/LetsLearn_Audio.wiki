@@ -28,6 +28,7 @@
 + [Maximilian](https://github.com/derikon/LetsLearn_Audio/wiki/Maximilian)
 + [Faust](https://github.com/derikon/LetsLearn_Audio/wiki/Faust)
 + [SuperCollider](https://github.com/derikon/LetsLearn_Audio/wiki/SuperCollider)
++ [JUCE](https://github.com/derikon/LetsLearn_Audio/wiki/JUCE)
 
 
 ## Hardware
