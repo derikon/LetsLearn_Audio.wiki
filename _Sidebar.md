@@ -16,6 +16,7 @@
 + [KFR](https://github.com/derikon/LetsLearn_Audio/wiki/KFR)
 + [Maximilian](https://github.com/derikon/LetsLearn_Audio/wiki/Maximilian)
 + [Faust](https://github.com/derikon/LetsLearn_Audio/wiki/Faust)
++ [SuperCollider](https://github.com/derikon/LetsLearn_Audio/wiki/SuperCollider)
 
 
 ### Synthesizers
@@ -26,6 +27,7 @@
 + [KFR](https://github.com/derikon/LetsLearn_Audio/wiki/KFR)
 + [Maximilian](https://github.com/derikon/LetsLearn_Audio/wiki/Maximilian)
 + [Faust](https://github.com/derikon/LetsLearn_Audio/wiki/Faust)
++ [SuperCollider](https://github.com/derikon/LetsLearn_Audio/wiki/SuperCollider)
 
 
 ## Hardware
