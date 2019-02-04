@@ -4,9 +4,11 @@
 
 ## Theory
 
+[Home](https://github.com/derikon/LetsLearn_Audio/wiki/Theory)
 
 ## Software
 
+[Home](https://github.com/derikon/LetsLearn_Audio/wiki/Software)
 
 ### DSP
 
@@ -40,6 +42,7 @@
 
 ## Hardware
 
+[Home](https://github.com/derikon/LetsLearn_Audio/wiki/Hardware)
 
 ### Sequencers
 
