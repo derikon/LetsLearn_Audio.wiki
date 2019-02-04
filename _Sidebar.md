@@ -13,6 +13,8 @@
 + [ofxPDSP](https://github.com/derikon/LetsLearn_Audio/wiki/ofxPDSP)
 + [eDSP](https://github.com/derikon/LetsLearn_Audio/wiki/eDSP)
 + [DSPFilters](https://github.com/derikon/LetsLearn_Audio/wiki/DSPFilters)
++ [KFR](https://github.com/derikon/LetsLearn_Audio/wiki/KFR)
++ [Maximilian](https://github.com/derikon/LetsLearn_Audio/wiki/Maximilian)
 
 
 ### Synthesizers
@@ -20,6 +22,8 @@
 + [VCV Rack](https://github.com/derikon/LetsLearn_Audio/wiki/VCVRack)
 + [VOSIMSynth](https://github.com/derikon/LetsLearn_Audio/wiki/VOSIMSynth)
 + [Tonic](https://github.com/derikon/LetsLearn_Audio/wiki/Tonic)
++ [KFR](https://github.com/derikon/LetsLearn_Audio/wiki/KFR)
++ [Maximilian](https://github.com/derikon/LetsLearn_Audio/wiki/Maximilian)
 
 
 ## Hardware
