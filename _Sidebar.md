@@ -12,9 +12,12 @@
 
 + [ofxPDSP](https://github.com/derikon/LetsLearn_Audio/wiki/ofxPDSP)
 + [eDSP](https://github.com/derikon/LetsLearn_Audio/wiki/eDSP)
++ [DSPFilters](https://github.com/derikon/LetsLearn_Audio/wiki/DSPFilters)
 
 
 ### Synthesizers
+
++ [VCV Rack](https://github.com/derikon/LetsLearn_Audio/wiki/VCVRack)
 
 
 ## Hardware
