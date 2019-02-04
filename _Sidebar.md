@@ -29,6 +29,7 @@
 + [Faust](https://github.com/derikon/LetsLearn_Audio/wiki/Faust)
 + [SuperCollider](https://github.com/derikon/LetsLearn_Audio/wiki/SuperCollider)
 + [JUCE](https://github.com/derikon/LetsLearn_Audio/wiki/JUCE)
++ [Simpe JUCE & Maximilian VSTs](https://github.com/derikon/LetsLearn_Audio/wiki/Simple-JUCE-and-Maximilian-VSTs)
 
 
 ## Hardware
