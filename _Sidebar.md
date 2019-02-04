@@ -35,6 +35,7 @@
 ### Drum/Loop Machines
 
 + [Hydrogen](https://github.com/derikon/LetsLearn_Audio/wiki/Hydrogen)
++ [Giada](https://github.com/derikon/LetsLearn_Audio/wiki/Giada)
 
 
 ## Hardware
