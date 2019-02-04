@@ -1,4 +1,3 @@
-
 # Faust
 
 > What is Faust?
