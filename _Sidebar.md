@@ -18,6 +18,7 @@
 ### Synthesizers
 
 + [VCV Rack](https://github.com/derikon/LetsLearn_Audio/wiki/VCVRack)
++ [VOSIMSynth](https://github.com/derikon/LetsLearn_Audio/wiki/VOSIMSynth)
 
 
 ## Hardware
