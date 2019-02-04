@@ -32,6 +32,11 @@
 + [Simpe JUCE & Maximilian VSTs](https://github.com/derikon/LetsLearn_Audio/wiki/Simple-JUCE-and-Maximilian-VSTs)
 
 
+### Drum/Loop Machines
+
++ [Hydrogen](https://github.com/derikon/LetsLearn_Audio/wiki/Hydrogen)
+
+
 ## Hardware
 
 
