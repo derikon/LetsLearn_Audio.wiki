@@ -13,6 +13,8 @@
 
 ### DSP
 
++ [ofxPDSP](https://github.com/derikon/LetsLearn_Audio/wiki/ofxPDSP)
+
 
 ### Synthesizers
 
