@@ -25,5 +25,6 @@
 
 ### Sequencers
 
++ [OTTO](https://github.com/derikon/LetsLearn_Audio/wiki/OTTO)
 
 ### Synthesizers
