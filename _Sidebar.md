@@ -47,6 +47,9 @@
 ### Sequencers
 
 + [OTTO](https://github.com/derikon/LetsLearn_Audio/wiki/OTTO)
++ [Minty Synth](https://github.com/derikon/LetsLearn_Audio/wiki/Minty-Synth)
++ [BitSynth](https://github.com/derikon/LetsLearn_Audio/wiki/BitSynth)
++ [8Bit Mixtape NEO](https://github.com/derikon/LetsLearn_Audio/wiki/8Bit-Mixtape-NEO)
 
 ### Synthesizers
 
@@ -54,6 +57,7 @@
 + [Arduino Octo-Synth](https://github.com/derikon/LetsLearn_Audio/wiki/Arduino-Octo-Synth)
 + [Minty Synth](https://github.com/derikon/LetsLearn_Audio/wiki/Minty-Synth)
 + [BitSynth](https://github.com/derikon/LetsLearn_Audio/wiki/BitSynth)
++ [8Bit Mixtape NEO](https://github.com/derikon/LetsLearn_Audio/wiki/8Bit-Mixtape-NEO)
 
 
 ### Misc
