@@ -4,7 +4,7 @@
 
 ![](https://raw.githubusercontent.com/googlecreativelab/open-nsynth-super/master/images/ons_main_hero.jpg)
 
-## Online Ressources
+## Online Resources
 
 + [official repository](https://github.com/googlecreativelab/open-nsynth-super)
 + [official website](https://nsynthsuper.withgoogle.com/)
