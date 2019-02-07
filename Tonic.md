@@ -2,6 +2,6 @@
 
 > Fast and easy audio synthesis in C++.
 
-## Online Ressources
+## Online Resources
 
 + [official repository](https://github.com/TonicAudio/Tonic)
