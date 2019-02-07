@@ -6,3 +6,4 @@
 
 + [official repository](https://github.com/supercollider/supercollider)
 + [official website](https://supercollider.github.io/)
++ [video tutorials](https://www.youtube.com/playlist?list=PLPYzvS8A_rTaNDweXe6PX4CXSGq4iEWYC) (21 videos from 2013)
