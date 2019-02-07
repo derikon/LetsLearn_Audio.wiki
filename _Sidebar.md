@@ -53,6 +53,7 @@
 + [NSynth](https://github.com/derikon/LetsLearn_Audio/wiki/NSynth)
 + [Arduino Octo-Synth](https://github.com/derikon/LetsLearn_Audio/wiki/Arduino-Octo-Synth)
 + [Minty Synth](https://github.com/derikon/LetsLearn_Audio/wiki/Minty-Synth)
++ [BitSynth](https://github.com/derikon/LetsLearn_Audio/wiki/BitSynth)
 
 
 ### Misc
