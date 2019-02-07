@@ -4,6 +4,6 @@
 
 ![Arduino Octo-Synth](http://www.cs.nott.ac.uk/~pszjm2/uploads/2011/11/IMAG0769.jpg)
 
-## Online Ressources
+## Online Resources
 + [official website](http://www.cs.nott.ac.uk/~pszjm2/projects/other/Arduino_Octo_Synth_.html)
 + [simplified build instructions](https://www.instructables.com/id/The-Arduino-OctoSynth/)
