@@ -2,9 +2,11 @@
 
 [Home](https://github.com/derikon/LetsLearn_Audio/wiki/home)
 
+
 ## Theory
 
 [Home](https://github.com/derikon/LetsLearn_Audio/wiki/Theory)
+
 
 ## Software
 
@@ -13,7 +15,9 @@
 
 ### Programming Languages
 
++ [SuperCollider](https://github.com/derikon/LetsLearn_Audio/wiki/SuperCollider)
 + [Faust](https://github.com/derikon/LetsLearn_Audio/wiki/Faust)
+
 
 ### Libraries & Frameworks
 
@@ -22,7 +26,6 @@
 + [DSPFilters](https://github.com/derikon/LetsLearn_Audio/wiki/DSPFilters)
 + [KFR](https://github.com/derikon/LetsLearn_Audio/wiki/KFR)
 + [Maximilian](https://github.com/derikon/LetsLearn_Audio/wiki/Maximilian)
-+ [SuperCollider](https://github.com/derikon/LetsLearn_Audio/wiki/SuperCollider)
 + [JUCE](https://github.com/derikon/LetsLearn_Audio/wiki/JUCE)
 
 
@@ -44,12 +47,14 @@
 
 [Home](https://github.com/derikon/LetsLearn_Audio/wiki/Hardware)
 
+
 ### Sequencers
 
 + [OTTO](https://github.com/derikon/LetsLearn_Audio/wiki/OTTO)
 + [Minty Synth](https://github.com/derikon/LetsLearn_Audio/wiki/Minty-Synth)
 + [BitSynth](https://github.com/derikon/LetsLearn_Audio/wiki/BitSynth)
 + [8Bit Mixtape NEO](https://github.com/derikon/LetsLearn_Audio/wiki/8Bit-Mixtape-NEO)
+
 
 ### Synthesizers
 
