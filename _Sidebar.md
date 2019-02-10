@@ -65,6 +65,7 @@
 + [Minty Synth](https://github.com/derikon/LetsLearn_Audio/wiki/Minty-Synth)
 + [BitSynth](https://github.com/derikon/LetsLearn_Audio/wiki/BitSynth)
 + [8Bit Mixtape NEO](https://github.com/derikon/LetsLearn_Audio/wiki/8Bit-Mixtape-NEO)
++ [Arduino Granular Synth](https://github.com/derikon/LetsLearn_Audio/wiki/Arduino-Granular-Synth)
 
 
 ### Misc
