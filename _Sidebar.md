@@ -27,6 +27,8 @@
 + [KFR](https://github.com/derikon/LetsLearn_Audio/wiki/KFR)
 + [Maximilian](https://github.com/derikon/LetsLearn_Audio/wiki/Maximilian)
 + [JUCE](https://github.com/derikon/LetsLearn_Audio/wiki/JUCE)
++ [Mozzi](https://github.com/derikon/LetsLearn_Audio/wiki/Mozzi)
+
 
 
 ### Synthesizers
